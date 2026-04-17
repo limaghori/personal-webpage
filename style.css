@@ -1,0 +1,161 @@
+/* GLOBAL */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #f5f0e8, #e6c79c);
+  color: #333;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  align-items: center;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #333;
+}
+
+.navbar a:hover {
+  color: #8b5e3c;
+}
+
+/* BUTTON */
+.btn {
+  background: #8b5e3c;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #5a3b24;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 40px;
+}
+
+.hero-img img {
+  width: 400px;
+  border-radius: 50%;
+  box-shadow: 0 10px 25px rgba(44, 3, 133, 0.146);
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h1 {
+  font-size: 40px;
+}
+
+.hero-text span {
+  color: #8b5e3c;
+}
+
+/* TYPING EFFECT */
+.typing {
+  border-right: 3px solid #8b5e3c;
+  white-space: nowrap;
+  overflow: hidden;
+  display: inline-block;
+  width: 0;
+  animation: typing 3s steps(10) forwards, blink 0.7s infinite;
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 10ch }
+}
+
+@keyframes blink {
+  50% { border-color: transparent }
+}
+
+/* CARD SECTIONS */
+.card {
+  background: rgba(192, 148, 112, 0.568);
+  margin: 30px auto;
+  padding: 20px;
+  max-width: 600px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* LIST */
+ul, ol {
+  text-align: left;
+  display: inline-block;
+}
+
+/* LINK */
+a {
+  color: #8b5e3c;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #333;
+  padding: 10px;
+}
+
+/* FORM */
+form {
+  display: block;
+  
+}
+
+input, textarea {
+  width: 90%;
+  margin: 10px auto;
+  padding: 10px;
+  display: block;
+  border-radius: 5px;
+}
+
+button {
+  margin-top: 10px;
+
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #333;
+  color: white;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+}
